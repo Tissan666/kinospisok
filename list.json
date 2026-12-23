@@ -1,14 +1,5 @@
 [
  {
-  "id": "my0i95a5oetjd",
-  "title": "Игра престолов",
-  "kind": "Фильм",
-  "year": "",
-  "url": "",
-  "poster": "",
-  "added": 1798052869373
- },
- {
   "id": "my0i8v96macof",
   "title": "Атака титанов",
   "kind": "Аниме",
@@ -16,5 +7,14 @@
   "url": "https://www.imdb.com/title/tt2560140/",
   "poster": "https://image.tmdb.org/t/p/w342/9whSxgqSW7dPIIMJyM4WG3BYVo7.jpg",
   "added": 1798052856378
+ },
+ {
+  "id": "my0i95a5oetjd",
+  "title": "Игра Престолов",
+  "kind": "Сериал",
+  "year": "2011",
+  "url": "https://www.imdb.com/title/tt0944947/",
+  "poster": "https://image.tmdb.org/t/p/w342/1sIAsLSaMwm3mb7Y6jISMv56McR.jpg",
+  "added": 1798052869373
  }
 ]
